@@ -1,130 +1,47 @@
-# Nestor Liquor Clone — White-Label Alcohol & Beverage E-Commerce Platform by Miracuves
+# Nestor Liquor Clone by Miracuves
 
-[![Live Demo](https://img.shields.io/badge/Live_Demo-Try_Now-e8344f?style=for-the-badge)](https://mxdemo.mimeld.com)
-[![Website](https://img.shields.io/badge/Solution_Page-miracuves.com-0b0b10?style=for-the-badge)](https://miracuves.com/nestor-liquor-clone/)
-[![Delivery](https://img.shields.io/badge/Go_Live-6_Working_Days-2ecc8f?style=for-the-badge)](https://miracuves.com/nestor-liquor-clone/#features)
-[![Support](https://img.shields.io/badge/Support-60_Days_+_12mo_Updates-blue?style=for-the-badge)](https://miracuves.com/nestor-liquor-clone/#features)
+Take a liquor store online with our white-label Nestor clone: storefront, ordering, delivery codes, offers and an admin panel.
 
-**MXDemo** is a production-ready, white-label Nestor Liquor clone: a complete alcohol & beverage e-commerce platform with age verification and admin console — delivered with **100% source code ownership** in **6 working days**.
+**[See the live demo](https://miracuves.com/nestor-liquor-clone/#demo)** · **[Solution page](https://miracuves.com/nestor-liquor-clone/)** · **[Talk to us](https://miracuves.com/contact/)**
 
-> 🍷 **See it running before you talk to anyone.** Live buyer app, store dashboard, and admin console — demo credentials are printed on the [solution page](https://miracuves.com/nestor-liquor-clone#demo). No sales call required.
+## Main features
 
----
+- Home Screen, Categories & Offers
+- Search & Store Pages
+- Product Pages That Sell
+- Cart, Checkout & Reorder
+- Wallet, Payments & Cash on Delivery
+- Order Tracking & Handover
+- Coupons, Loyalty & Referrals
+- Store App & Store Panel
+- Delivery App & Dispatch
+- Dashboard, Reports & Analytics
+- Catalog & Stock Tools
+- Logins, Chat & Notifications
 
-## 🚀 Live Demos
+## Price
 
-| Environment | URL | What you can test |
-|---|---|---|
-| 📱 Buyer App | [mas.mimeld.com](https://mas.mimeld.com) | Browse, age-verify, order, track delivery |
-| 🌐 Web Store | [mxdemo.mimeld.com](https://mxdemo.mimeld.com) | Full wine/spirits e-commerce in browser |
-| 🍾 Store Dashboard | [Solution page → Demo](https://miracuves.com/nestor-liquor-clone#demo) | Inventory, orders, compliance, analytics |
-| 🛠️ Admin Console | [Solution page → Demo](https://miracuves.com/nestor-liquor-clone#demo) | Stores, regions, age checks, analytics |
+**$2,499**, one-time, in USD.
 
-Demo credentials for all environments: **[miracuves.com/nestor-liquor-clone → Demo section](https://miracuves.com/nestor-liquor-clone/#demo)**
+Prices checked 29 December 2026. The [solution page](https://miracuves.com/nestor-liquor-clone/#pricing) always shows the current price.
 
----
+## What is included
 
-## ✨ What Makes This Nestor Liquor Clone Different
+- Full source code, handed over to you
+- Your name, logo and colors
+- Delivery in 6 working days for the ready-made build; custom work is scoped separately
+- 60 days of guidance, 6 months of priority bug fixes and 12 months of Android and iOS compliance updates
 
-Most alcohol-delivery scripts stop at "catalog + checkout." This platform ships with the features that actually run an alcohol-e-commerce *business*:
+The full list is in [what's included](https://miracuves.com/nestor-liquor-clone/#included), and common questions are answered in the [FAQ](https://miracuves.com/nestor-liquor-clone/#faq).
 
-- **Age Verification Built-In** — ID + selfie + age gate at checkout + delivery — required to sell alcohol online legally
-- **Sommelier-Grade Catalog** — varietal, region, vintage, pairing, ratings — same depth Vivino and Drizly built for wine/spirits
-- **Same-Day Delivery with ID Check** — courier scans ID at door — what enables alcohol delivery in 30+ markets
-- **Subscription Cases** — monthly curated wine/spirits cases — what drives Drizly, Flaviar, and Winc's LTV
-- **Regional Compliance Rules** — state-by-state rules for hours, IDs, deliveries — same logic every alcohol e-commerce needs
+## About this repository
 
-## 📦 Core Features
+This is a product overview. The source code is delivered to clients on purchase and is not published here.
 
-**Buyer:** age verification · browse catalog · wine/spirits education · taste profile · cart with delivery window · live tracking · reviews
+## About Miracuves
 
-**Store / Vendor:** inventory · orders · age-checked delivery · compliance reports · payouts · analytics
-
-**Admin:** regional rules · age verification · store approvals · commission engine · analytics
-
-## 🏗️ Architecture
-
-```mermaid
-flowchart LR
-    A[Buyer App<br/>Flutter]
-    B[Web Store<br/>Responsive]
-    W[Store Dashboard]
-    AD[Admin Console]
-    A --> G[REST API<br/>Node.js]
-    B --> G
-    W --> G
-    AD --> G
-    G --> DB[(PostgreSQL)]
-    G --> ES[Elasticsearch<br/>Catalog]
-    ES --> A
-    ES --> B
-    G --> AGE[Age<br/>Verification]
-```
-
-**Stack:** Flutter mobile apps · Node.js backend · Elasticsearch for catalog · PostgreSQL · Stripe · ID-verification provider · Stripe, regional gateways, ID-verification add-on
-
-## 📋 What’s Included
-
-- ✅ Full source code — backend, web, mobile apps, panels (no encryption, no license locks)
-- ✅ Deployment to your servers & app store submission assistance
-- ✅ Your branding — white-label rename, logo, colors, domain
-- ✅ 60 days post-launch support + 12 months of free updates
-- ✅ Documentation & handover
-
-**Pricing:** from **$2,899**, transparent on the [solution page](https://miracuves.com/nestor-liquor-clone/#features) — no "contact us for quote" games.
-
-## 🆚 Why Not Build From Scratch?
-
-Custom alcohol-delivery platforms run $80k–$300k and 5–10 months. A proven white-label base gets you to market in 6 working days for a fraction of that, with your budget preserved for compliance and courier ID checks.
-
-## 📚 Resources
-
-- 📖 [Nestor Liquor Clone — Full Solution Page](https://miracuves.com/nestor-liquor-clone) (features, pricing, demos, FAQ)
-- 💰 [How Much Does an Alcohol E-Commerce App Cost in 2026?](https://miracuves.com/nestor-liquor-clone#features) pricing breakdown & what's included
-- 📝 [Best Nestor Liquor Clone Script in 2026](https://miracuves.com/nestor-liquor-clone#features) features, pricing & launch guide
-- 🧠 [Regional Alcohol Delivery Compliance](https://miracuves.com/nestor-liquor-clone#features) state-by-state rule map
-- ✅ [Miracuves Facts & Claims Ledger](https://miracuves.com/nestor-liquor-clone#faq) every claim we make, verified
-- 💻 [Nestor Liquor Clone — Technical Stack](https://miracuves.com/nestor-liquor-clone#techstack) languages, databases, infra, payments, hosting
-- 🔄 [Nestor Liquor Clone — How It Works / User Flow](https://miracuves.com/nestor-liquor-clone#flow) step-by-step product walkthrough
-
-## 🏢 About Miracuves
-
-[Miracuves Solutions](https://miracuves.com) builds white-label clone apps and custom software from Mumbai, India — 90+ ready-made solutions, live demos for every product, transparent pricing, and delivery in 6 working days. Operating since 2010.
-
-**Talk to us:** [WhatsApp](https://wa.me/919830009649) · [Schedule a consultation](https://miracuves.com/schedule-consultation/) · [miracuves.com](https://miracuves.com)
+[Miracuves](https://miracuves.com/) is a software company in Mumbai, India, building ready-made and custom software since 2010. Every figure we publish is explained in our [facts ledger](https://miracuves.com/facts/), and client work is in the [portfolio](https://miracuves.com/portfolio/).
 
 ---
 
-### ⚠️ Note on This Repository
-
-This repository is a product overview. The full source code is delivered to clients on purchase — see [what’s included](https://miracuves.com/nestor-liquor-clone/#features). For a hands-on evaluation, use the live demos above; credentials are public on the solution page.
-
-*Keywords: nestor liquor clone, nestor liquor clone script, alcohol delivery, wine app, spirits e-commerce, white label Drizly, ID verification, Flutter, Node.js*
-
----
-
-<!--
-══════════════════════════════════════════════════
-TEMPLATE VARIABLE KEY — auto-generated from Netflix-Clone pattern
-══════════════════════════════════════════════════
-{APP_NAME}        Nestor Liquor Clone
-{MX_NAME}         MXDemo
-{CATEGORY}        Alcohol & Beverage E-Commerce Platform
-{DEMO_WEB}        mxdemo.mimeld.com
-{PRICE}           $2,899
-{SLUG}            nestor-liquor-clone
-{SOLUTION_URL}    https://miracuves.com/nestor-liquor-clone/
-{VERTICAL}        alcohol
-
-See /tmp/verticals/alcohol.txt for the vertical config used to generate this README.
-══════════════════════════════════════════════════
--->
-
----
-
-## 🏛️ Sovereign Architecture & Institutional Engineering Reference
-
-For technical teams evaluating enterprise-scale deployments, custom white-label licensing, or sovereign source code ownership:
-
-- **100% Full Source Code Ownership:** Production-grade native mobile (iOS/Android) and distributed web microservices deployed to your own private AWS/GCP cloud.
-- **Zero Marketplace Take-Rates:** Retain 100% of platform gross merchandise volume (GMV) and transaction revenue with sovereign billing infrastructure.
+Third-party names and trademarks belong to their owners. Miracuves is not affiliated with, endorsed by or sponsored by them.
